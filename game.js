@@ -216,6 +216,7 @@ function initIndex() {
     html += '<a class="link" href="' + pages[game.step] + '.html">Продолжить игру</a>';
   }
   html += '<a class="link" href="catalog.html">Арсенал миссии</a>';
+  html += '<a class="link" href="exchange.html">Обмен доступной валюты</a>';
   html += '</section>';
   app.innerHTML = html;
   $('#start').type = 'submit';
