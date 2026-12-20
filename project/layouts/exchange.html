@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Exchange — Космическая миссия</title>
+
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/exchange.css">
+</head>
+<body>
+    <main id="app">
+        <section class="panel exchange-panel">
+
+            <h1 class="title">Galactic Exchange</h1>
+
+            <p class="sub center">
+                Межгалактическая биржа валют
+            </p>
+
+            <section class="exchange-box">
+                <h2>Конвертер валют</h2>
+
+                <label for="amount">Количество:</label>
+                <input
+                    type="number"
+                    id="amount"
+                    min="0"
+                    step="any"
+                    value="100"
+                    placeholder="Введите сумму"
+                >
+
+                <div class="currency-fields">
+                    <div>
+                        <label for="fromCurrency">Из валюты:</label>
+                        <select id="fromCurrency"></select>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="swapButton"
+                        class="swap-button"
+                        title="Поменять валюты местами"
+                    >
+                        ⇄
+                    </button>
+
+                    <div>
+                        <label for="toCurrency">В валюту:</label>
+                        <select id="toCurrency"></select>
+                    </div>
+                </div>
+
+                <button type="button" id="convertButton" class="btn">
+                    Конвертировать
+                </button>
+
+                <div class="result-box">
+                    <p>Результат обмена:</p>
+                    <output id="result">Загрузка валют...</output>
+                </div>
+
+                <p id="exchangeMessage" class="err"></p>
+            </section>
+
+            <section class="exchange-box">
+                <h2>Курсы валют</h2>
+
+                <div class="table-wrapper">
+                    <table class="currency-table">
+                        <thead>
+                            <tr>
+                                <th>Валюта</th>
+                                <th>Код</th>
+                                <th>Ценность в Эдди</th>
+                            </tr>
+                        </thead>
+                        <tbody id="currencyTableBody">
+                            <tr>
+                                <td colspan="3">Загрузка данных...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="exchange-box hierarchy">
+                <h2>Иерархия валют</h2>
+
+                <p>
+                    Экономика галактики построена на пяти уровнях.
+                    Каждая следующая валюта в 100 раз ценнее предыдущей.
+                </p>
+
+                <div class="hierarchy-list">
+                    <div class="hierarchy-item">
+                        <strong>1 Энергокредит</strong>
+                        <span>= 100 Эдди</span>
+                    </div>
+
+                    <div class="hierarchy-item">
+                        <strong>1 Кредит</strong>
+                        <span>= 100 Энергокредитов</span>
+                    </div>
+
+                    <div class="hierarchy-item">
+                        <strong>1 Юнит</strong>
+                        <span>= 100 Кредитов</span>
+                    </div>
+
+                    <div class="hierarchy-item">
+                        <strong>1 Платина</strong>
+                        <span>= 100 Юнитов</span>
+                    </div>
+                </div>
+            </section>
+
+            <a href="index.html" class="link">
+                ← Вернуться на главный экран
+            </a>
+
+        </section>
+    </main>
+
+    <script src="../logic/exchange.js"></script>
+</body>
+</html>

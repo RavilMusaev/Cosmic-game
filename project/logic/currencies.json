@@ -1,0 +1,35 @@
+{
+  "baseCurrency": "EDD",
+  "currencies": [
+    {
+      "code": "EDD",
+      "name": "Эдди",
+      "symbol": "EDD",
+      "rateToBase": 1
+    },
+    {
+      "code": "ECR",
+      "name": "Энергокредиты",
+      "symbol": "ECR",
+      "rateToBase": 100
+    },
+    {
+      "code": "CR",
+      "name": "Кредиты",
+      "symbol": "CR",
+      "rateToBase": 10000
+    },
+    {
+      "code": "UNT",
+      "name": "Юниты",
+      "symbol": "UNT",
+      "rateToBase": 1000000
+    },
+    {
+      "code": "PLT",
+      "name": "Платина",
+      "symbol": "PLT",
+      "rateToBase": 100000000
+    }
+  ]
+}
